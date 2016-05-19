@@ -8,4 +8,6 @@ git clone https://github.com/Shougo/neobundle.vim.git
 <br>
 vi
 <br>
-NeoBundleInstall
+:NeoBundleInstall
+<br>
+:VimProcInstall
