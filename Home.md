@@ -11,3 +11,5 @@ vi
 :NeoBundleInstall
 <br>
 :VimProcInstall
+<br>
+git clone https://github.com/Shougo/neocomplcache.vim
